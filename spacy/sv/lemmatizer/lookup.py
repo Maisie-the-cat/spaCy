@@ -1,7 +1,8 @@
 # coding: utf8
 from __future__ import unicode_literals
 
-LOOK_UP = {
+
+LOOKUP = {
     "A-bombens": "A-bomb",
     "A-bomberna": "A-bomb",
     "A-bombers": "A-bomb",

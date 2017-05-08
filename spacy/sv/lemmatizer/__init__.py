@@ -1,6 +1,8 @@
 # coding: utf8
 from __future__ import unicode_literals
 
+from .lookup import LOOKUP
+
 
 LEMMA_RULES = {
     "noun": [

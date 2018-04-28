@@ -190262,7 +190262,6 @@ LOOKUP = {
     "gämserna": "gäms",
     "gämsernas": "gäms",
     "gämsers": "gäms",
-    "gäng": "gänga",
     "gängad": "gänga",
     "gängade": "gängad",
     "gängades": "gängad",

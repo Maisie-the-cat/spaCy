@@ -651422,7 +651422,6 @@ LOOKUP = {
     "åpnasts": "åpen",
     "åpne": "åpen",
     "åpnes": "åpen",
-    "år": "åra",
     "åran": "åra",
     "årans": "åra",
     "åras": "åra",

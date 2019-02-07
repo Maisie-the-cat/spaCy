@@ -233167,7 +233167,6 @@ LOOKUP = {
     "jades": "jade",
     "jaet": "ja",
     "jaets": "ja",
-    "jag": "jaga",
     "jagad": "jaga",
     "jagade": "jaga",
     "jagades": "jaga",

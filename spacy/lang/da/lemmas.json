@@ -1,7 +1,4 @@
-# coding: utf8
-from __future__ import unicode_literals
-
-LOOKUP = {
+{
     "3d-billede": "3d-billede",
     "3d-billeder": "3d-billede",
     "3d-billederne": "3d-billede",

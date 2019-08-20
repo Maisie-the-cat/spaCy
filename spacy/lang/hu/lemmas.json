@@ -1,8 +1,4 @@
-# coding: utf8
-from __future__ import unicode_literals
-
-
-LOOKUP = {
+{
     "Aaronsonnak": "﻿Aaronson",
     "Aaronsont": "Aaronson",
     "Abbáziában": "Abbázia",

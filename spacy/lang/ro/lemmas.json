@@ -1,10 +1,4 @@
-# coding: utf8
-from __future__ import unicode_literals
-
-# Original pairs downloaded from http://www.lexiconista.com/datasets/lemmatization/
-# Replaced characters using cedillas with the correct ones (ș and ț)
-
-LOOKUP = {
+{
     "abale": "aba",
     "abalei": "aba",
     "abalele": "aba",

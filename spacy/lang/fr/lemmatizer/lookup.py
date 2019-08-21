@@ -139784,7 +139784,7 @@ LOOKUP = {
 	"nomadisant": ("nomadiser",),
 	"nomadisent": ("nomadiser",),
 	"nomadismes": ("nomadisme",),
-	"nombres": ("nombrer",),
+	"nombres": ("nombre",),
 	"nombreuse": ("nombreux",),
 	"nombreuses": ("nombreux",),
 	"nombrilismes": ("nombrilisme",),

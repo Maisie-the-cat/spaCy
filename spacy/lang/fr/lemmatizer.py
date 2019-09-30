@@ -1,9 +1,9 @@
 # coding: utf8
 from __future__ import unicode_literals
 
-from ....symbols import POS, NOUN, VERB, ADJ, ADV, PRON, DET, AUX, PUNCT, ADP
-from ....symbols import SCONJ, CCONJ
-from ....symbols import VerbForm_inf, VerbForm_none, Number_sing, Degree_pos
+from ...symbols import POS, NOUN, VERB, ADJ, ADV, PRON, DET, AUX, PUNCT, ADP
+from ...symbols import SCONJ, CCONJ
+from ...symbols import VerbForm_inf, VerbForm_none, Number_sing, Degree_pos
 
 
 class FrenchLemmatizer(object):
